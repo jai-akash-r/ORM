@@ -47,7 +47,10 @@ admin.site.register(Car, CarAdmin)
 
 
 ## OUTPUT
-<img width="1211" height="640" alt="Screenshot 2026-12-08 183320" src="https://github.com/user-attachments/assets/341bf42a-51c5-4124-a503-db8efed2aacf" />
+<img width="837" height="230" alt="Screenshot 2026-12-08 192034" src="https://github.com/user-attachments/assets/8ec6093e-4e1a-4a83-8de0-8e6b72a4ecd4" />
+<img width="825" height="325" alt="Screenshot 2026-12-08 192054" src="https://github.com/user-attachments/assets/a3f3126a-28e6-44dd-b10f-f300a5b61885" />
+
+
 
 ## RESULT
 Thus the program for creating car inventory database database using ORM hass been executed successfully
