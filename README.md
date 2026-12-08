@@ -1,4 +1,4 @@
-# Ex01 Django ORM Web Application
+# Ex02 Django ORM Web Application
 ## Date:08-12-2026
 
 ## AIM
